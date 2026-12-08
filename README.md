@@ -8,12 +8,12 @@ Software Engineering Technology (AI) co-op student at Centennial College, buildi
 
 ## Tech Stack
 
-**Languages:** Python, Java, C#, JavaScript, SQL
-**Data & ML:** pandas, scikit-learn, matplotlib (linear regression, data cleaning and visualization)
-**Backend & APIs:** Node.js, Express, FastAPI, SQLAlchemy, Pydantic, ASP.NET Core, Entity Framework Core, JDBC, REST, JWT authentication, SQLite, MongoDB
-**Testing & Tools:** pytest, GitHub Actions CI, Git/GitHub, Linux and Bash
-**Front end:** React, Vite, React Router
-**Learning:** Docker, AI/ML fundamentals
+- **Languages:** Python, Java, C#, JavaScript, SQL
+- **Data & ML:** pandas, scikit-learn, matplotlib (linear regression, data cleaning and visualization)
+- **Backend & APIs:** Node.js, Express, FastAPI, SQLAlchemy, Pydantic, ASP.NET Core, Entity Framework Core, JDBC, REST, JWT authentication, SQLite, MongoDB
+- **Testing & Tools:** pytest, GitHub Actions CI, Git/GitHub, Linux and Bash
+- **Front end:** React, Vite, React Router
+- **Learning:** Docker, AI/ML fundamentals
 
 ## Featured Projects
 
